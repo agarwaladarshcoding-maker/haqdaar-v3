@@ -7,6 +7,8 @@ A phone line that tells a caller about government schemes they may have a right 
 - A **call-back** that is not picked up, is cut, or drops sends the answer by SMS, as text plus a sound link.
 - The line knows **51 schemes**: 17 live ones (keys and talk) and 34 new ones from the team (talk only).
 
+**Note for a fresh clone:** the recorded audio and its index (`audio/`) are generated files and are not committed, so tests that load the voice lines fail until it is built (`make render`, which uses a paid speech API).
+
 Start with `HANDOFF.md`. The design is the flow charts in `flow/`. The order of work is in `PLAN.md`.
 
 ## Try everything: one command
