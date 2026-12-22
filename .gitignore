@@ -27,3 +27,5 @@ brain/.obsidian/workspace*.json
 
 # tools/pace_samples and tools/barge_eval write here
 scratch/
+.env.*
+!.env.example
